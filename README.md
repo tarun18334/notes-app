@@ -1,16 +1,67 @@
-# React + Vite
+# Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Notes Application built using React and Tailwind CSS. Users can create, view, and delete notes, with all data stored in Local Storage for persistence across browser refreshes.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Create new notes
+* View saved notes instantly
+* Delete notes
+* Persistent storage using Local Storage
+* Responsive design for desktop and mobile devices
+* Clean and modern user interface
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Tailwind CSS
+* JavaScript (ES6+)
+* Local Storage API
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+2. Navigate to the project folder
+
+```bash
+cd notes-app
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Run the application
+
+```bash
+npm run dev
+```
+
+## How It Works
+
+1. Enter a note title.
+2. Enter note details.
+3. Click **Add Note**.
+4. Notes appear in the Recent Notes section.
+5. Notes remain saved after refreshing the page.
+6. Click **Delete** to remove a note.
+
+## Future Improvements
+
+* Edit notes
+* Search functionality
+* Categories and tags
+* Dark/Light theme toggle
+* Cloud database integration
+* User authentication
+
+## Author
+
+Tarun Sharma
